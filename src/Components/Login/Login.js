@@ -1,6 +1,6 @@
 import React, { Component } from 'react'
 import axios from 'axios'
-import { updateUser } from '.../../../src/redux/userReducer'
+import { updateUser } from '../../../src/redux/userReducer'
 import { connect } from 'react-redux'
 import styled from 'styled-components'
 import { Link } from 'react-router-dom'
