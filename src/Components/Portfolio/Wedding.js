@@ -38,7 +38,7 @@ const wedding_set = [ wed1, wed2, wed3, wed4, wed5, wed6, wed7, wed8, wed9, wed1
 export default class Wedding extends Component {
   render() {
     return <div className="box-container">
-      <Gallery step={100} images={wedding_set} /> 
+      <Gallery step="100" images={wedding_set} />
       </div>
   }
 }

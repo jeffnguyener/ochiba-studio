@@ -32,7 +32,7 @@ const maternity_img = [ mat1, mat2, mat3, mat4, mat5, mat6, mat7, mat8, mat9, ma
 export default class Maternity extends Component {
   render() {
     return <div className="box-container">
-      <Gallery step={100} 
+      <Gallery step="100"
       // images={maternity_set} 
       images={maternity_img}
       /> 

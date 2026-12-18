@@ -38,7 +38,7 @@ const portrait_img = [ port1, port2, port3, port11, port4, port5, port6, port7, 
 export default class Portraits extends Component {
   render() {
     return <div className="box-container">
-      <Gallery step={100} 
+      <Gallery step="100"
       // images={portrait_set} 
       images={portrait_img}
       /> 
